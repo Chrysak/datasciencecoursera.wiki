@@ -1,4 +1,4 @@
-Le projet XXX est un projet R&D et d'innovation qui a été initiée en 2020 au sein de `Nom_Entreprise, Nom_Agence` et qui s'inscrit dans une démarche d'un projet R&D éligible au CIR (Crédit Impôt Recherche).
+Le projet XXX est un projet R&D et d'innovation qui a été initié en 2020 au sein de `Nom_Entreprise, Nom_Agence` et qui s'inscrit dans une démarche d'un projet R&D éligible au CIR (Crédit Impôt Recherche).
 
 # Qu'est-ce qu'un Projet R&D ? Et d'innovation ? 
 > Un projet R&D : cf. link à rajouter 
