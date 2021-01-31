@@ -7,5 +7,8 @@ Le projet XXX est un projet R&D et d'innovation qui a été initiée en 2020 au 
 * yyyy
 * xxxx
 * zzzz 
+# Et plus précisément, en quoi consiste le projet XXX ?
+L'idée de départ est partie du constat que ....
+
 
    
