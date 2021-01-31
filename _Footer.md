@@ -1,2 +1,2 @@
-* Nouveau membre / Newcomer :   
+* Nouveau membre / Newcomer : [Votre intégration au projet](https://github.com/Chrysak/datasciencecoursera/wiki/Votre-int%C3%A9gration-au-projet)  
 * Présentation FR :  [Présentation du projet XXX](https://github.com/Chrysak/datasciencecoursera/wiki/Pr%C3%A9sentation-du-Projet-XXX-(FR))
